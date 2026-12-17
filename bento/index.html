@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabriel Tang</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#EDEFF2;--ink:#15161A;--mute:#555963;--tomato:#D9DBE0;--butter:#FFFFFF;--cobalt:#15161A;--mint:#FFFFFF;--lilac:#C9CBD1;--soft:#F4F5F7}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+a{color:inherit}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:8px}
+h1,h2,h3{margin:0;line-height:1;letter-spacing:-.03em}
+.page{max-width:1280px;margin:0 auto;padding:28px max(24px,env(safe-area-inset-right)) 64px max(24px,env(safe-area-inset-left))}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.t{border-radius:28px;padding:32px 36px;background:#fff;text-decoration:none;display:flex;flex-direction:column;gap:16px}
+.s2{grid-column:span 2}.s4{grid-column:span 4}.r2{grid-row:span 2}
+.pill{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;background:#fff}
+.pill.ink{background:var(--ink);color:#fff}
+.sec{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 16px;padding:40px 4px 4px}
+.sec h2{font-weight:800;font-size:clamp(36px,4.6vw,52px)}
+.sec p{margin:0;color:var(--mute)}
+@media (max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.s4{grid-column:span 2}}
+@media (max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}.s2,.s4{grid-column:auto}.r2{grid-row:auto}.t{padding:26px 24px;border-radius:24px}.page{padding:20px 14px 48px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<style>
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:4px 4px 16px}
+.logo{font-weight:800;font-size:21px;letter-spacing:-.02em;text-decoration:none}
+header nav{display:flex;flex-wrap:wrap;gap:8px}
+</style>
+<header>
+  <a class="logo" href="#top">gabriel tang</a>
+  <nav aria-label="Sections">
+    <a class="pill" href="#experience">Experience</a>
+    <a class="pill" href="#projects">Projects</a>
+    <a class="pill ink" href="#hi">Say hi</a>
+  </nav>
+</header>
+
+<style>
+.intro{background:var(--ink);color:#F4F4F1;justify-content:space-between;min-height:470px;padding:40px}
+.live{display:inline-flex;align-items:center;gap:10px;font-weight:600;color:var(--mint);font-size:16px}
+.live i{width:10px;height:10px;border-radius:50%;background:var(--mint);display:block}
+.intro h1{font-weight:800;font-size:clamp(54px,6.6vw,96px);line-height:.92;letter-spacing:-.045em}
+.intro p{margin:0;font-size:21px;line-height:1.4;max-width:32ch;color:#C9CBD1}
+.cur{background:var(--cobalt);color:#fff;justify-content:flex-start;gap:12px}
+.cur h2{font-size:18px;font-weight:600;letter-spacing:0;color:#C9CBD1}
+.role{display:flex;justify-content:space-between;align-items:baseline;gap:6px 16px;flex-wrap:wrap;padding:12px 0;border-top:1px solid rgba(255,255,255,.28)}
+.role b{font-size:26px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.role span{font-size:15px;color:#C9CBD1}
+.mini{justify-content:space-between;min-height:222px}
+.mini small{font-size:15px;font-weight:600}
+.mini strong{font-size:32px;font-weight:800;line-height:1;letter-spacing:-.03em}
+.mini em{font-style:normal;font-size:15px;display:block;margin-top:6px}
+@media (max-width:960px){.mini{min-height:0}}
+@media (max-width:600px){.intro{min-height:380px;padding:28px 24px}}
+</style>
+<section id="top" class="grid" aria-label="Introduction">
+  <div class="t s2 r2 intro">
+    <span class="live"><i></i>Now: AI Engineer Intern at Starhub</span>
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <h1>Hi, I'm Gabriel.</h1>
+      <p>Penultimate-year Computer Science &amp; Business at NUS. I build software, ship products, and make apps that make lives better.</p>
+    </div>
+  </div>
+  <div class="t s2 cur">
+    <h2>Currently</h2>
+    <div>
+      <div class="role"><b>AI Engineer Intern, StarHub</b></div>
+      <div class="role"><b>Founding Software Engineer, HELB</b></div>
+    </div>
+  </div>
+  <div class="t mini" style="background:var(--mint)">
+    <small>Studying</small>
+    <div><strong>CS &amp; Business</strong><em>National University of Singapore, class of 2028</em></div>
+  </div>
+  <div class="t mini" style="background:var(--butter)">
+    <small>Based in</small>
+    <div><strong>Singapore</strong><em>1.35°N, 103.82°E</em></div>
+  </div>
+</section>
+
+<style>
+.exp{padding:36px}
+.jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.job{background:var(--soft);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:6px}
+.jtop{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.cb{width:44px;height:44px;border-radius:12px;background:#fff;display:grid;place-items:center;font-weight:800;font-size:13px;color:var(--ink);overflow:hidden;flex:none}
+.cb img{width:100%;height:100%;object-fit:contain;padding:7px}
+.when{font-size:14px;font-weight:600;color:var(--mute);white-space:nowrap}
+.when.now{color:var(--ink)}
+.job h3{font-size:24px;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin-top:6px}
+.job .co{font-size:16px;font-weight:600}
+.job p{margin:4px 0 0;font-size:16px;line-height:1.45;color:#33363D}
+.job details{margin-top:4px}
+.job summary{cursor:pointer;font-weight:600;font-size:15px;color:var(--cobalt);width:max-content;padding:4px 0;list-style:none}
+.job summary::-webkit-details-marker{display:none}
+.job summary::after{content:" +"}.job details[open] summary::after{content:" −"}
+.job ul{margin:6px 0 0;padding-left:18px;font-size:15px;line-height:1.45;color:#33363D}
+.job li{margin:5px 0}
+@media (max-width:760px){.jobs{grid-template-columns:minmax(0,1fr)}.exp{padding:26px 18px}.job{padding:20px}}
+</style>
+<div class="sec" id="experience"><h2>Experience</h2></div>
+<section class="grid" aria-label="Experience">
+  <div class="t s4 exp">
+    <div class="jobs">
+      <article class="job" style="--c:var(--cobalt)">
+        <div class="jtop"><span class="cb" aria-hidden="true"><img src="data:image/png;base64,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" alt=""></span><span class="when now">Now</span></div>
+        <h3>AI Engineer Intern</h3><span class="co">StarHub · Data &amp; AI</span>
+        <p>Building agentic workflows with LangChain in StarHub's Data &amp; AI team.</p>
+      </article>
+      <article class="job" style="--c:var(--cobalt)">
+        <div class="jtop"><span class="cb" aria-hidden="true">HELB</span><span class="when now">Now</span></div>
+        <h3>Founding Software Engineer</h3><span class="co"><a href="https://helbapp.com">HELB</a> · Earn as you travel</span>
+        <p>Building the mobile app for a marketplace where travellers bring home overseas buys. We have about 2,000 registered users, and are backed by B71.</p>
+      </article>
+      <article class="job" style="--c:var(--tomato)">
+        <div class="jtop"><span class="cb" aria-hidden="true">M</span><span class="when">Aug to Nov 2026</span></div>
+        <h3>Product Management Intern</h3><span class="co">Monee · MariBank</span>
+        <p>Owned PRDs for mobile banking features across Singapore, Indonesia and the Philippines, from scoping to release.</p>
+        <details><summary>Details</summary><ul>
+          <li>Took PRDs through the full SDLC with business, design, backend and QA teams to settle scope, edge cases and sign-off.</li>
+          <li>Evaluated backend architecture options and mapped data integration rules.</li>
+          <li>Used AI tools for UI mockups and agent scripts over GitLab codebases to trace route dependencies.</li>
+          <li>Ran release workflows in Jira and Figma for seasonal app revamps and internal admin tools.</li>
+        </ul></details>
+      </article>
+      <article class="job" style="--c:var(--tomato)">
+        <div class="jtop"><span class="cb" aria-hidden="true">S</span><span class="when">May to Aug 2026</span></div>
+        <h3>Product Management Intern</h3><span class="co">Shopee · SPX Express</span>
+        <p>Data workflows, release testing and client API integrations for SPX Express.</p>
+        <details><summary>Details</summary><ul>
+          <li>Built Python and SQL workflows to automate reporting and support product decisions.</li>
+          <li>Ran user acceptance testing for SPX Express software before rollout.</li>
+          <li>Helped clients integrate SPX APIs and debugged integration issues.</li>
+          <li>Built and maintained internal and client-facing chatbots.</li>
+        </ul></details>
+      </article>
+      <article class="job" style="--c:var(--mint)">
+        <div class="jtop"><span class="cb" aria-hidden="true">SIF</span><span class="when">Jan to May 2026</span></div>
+        <h3>Systematic Analyst</h3><span class="co">NUS Student Investment Fund</span>
+        <p>Systematics &amp; Infrastructure team: built a real-time Kalshi dashboard and led a parquet-to-AWS data migration.</p>
+        <details><summary>Details</summary><ul>
+          <li>Kalshi prediction-market dashboard on the REST API, with Streamlit and a Telegram bot for scheduled updates.</li>
+          <li>Led the migration of parquet data to an AWS database.</li>
+          <li>Analysed factors behind Taiwan's FX, equities and rates.</li>
+        </ul></details>
+      </article>
+      <article class="job" style="--c:var(--cobalt)">
+        <div class="jtop"><span class="cb" aria-hidden="true">DG</span><span class="when">Aug 2025 to May 2026</span></div>
+        <h3>Software Engineer</h3><span class="co">Developer Group @ NUS Computing</span>
+        <p>Backend for itsRainingRaincoats: TypeScript API endpoints on the T3 stack (Next.js, tRPC, PostgreSQL, Prisma, Supabase, Docker).</p>
+      </article>
+      <article class="job" style="--c:var(--cobalt)">
+        <div class="jtop"><span class="cb" aria-hidden="true">W</span><span class="when">Apr 2024 to May 2026</span></div>
+        <h3>Software Engineer</h3><span class="co"><a href="https://apps.apple.com/us/app/worked/id6747326259">Worked</a> · Self-employed</span>
+        <p>Designed, built and shipped an iOS workout planner to the App Store.</p>
+        <details><summary>Details</summary><ul>
+          <li>SwiftUI and SwiftData for planning, completion tracking and a calendar view.</li>
+          <li>CloudKit sync, and Strava OAuth 2.0 with credentials in the iOS Keychain.</li>
+          <li>Location-based tracking with CoreLocation and MapKit reverse geocoding.</li>
+        </ul></details>
+      </article>
+      <article class="job" style="--c:var(--cobalt)">
+        <div class="jtop"><span class="cb" aria-hidden="true">V</span><span class="when">May to Aug 2025</span></div>
+        <h3>Software Engineer Intern</h3><span class="co">Vibeji · Ho Chi Minh City</span>
+        <p>Full-stack work on Thrii.ai, an agentic AI product for Vietnamese users, through NUS Overseas Colleges.</p>
+        <details><summary>Details</summary><ul>
+          <li>Built across Laravel, Vue.js, Node.js and PHP, and prototyped a faster onboarding flow.</li>
+          <li>Worked with webhooks, HTTP requests and Meta's Graph API.</li>
+          <li>Learned event-driven architecture and how AI agents fit into it.</li>
+        </ul></details>
+      </article>
+      <article class="job" style="--c:var(--mint)">
+        <div class="jtop"><span class="cb" aria-hidden="true">F</span><span class="when">Jan to Jun 2024</span></div>
+        <h3>Data Analyst Intern</h3><span class="co">Fave</span>
+        <p>SQL dashboards and UiPath automation that lifted data extraction efficiency by over 20%.</p>
+        <details><summary>Details</summary><ul>
+          <li>Weekly analysis of product verticals and app surfaces: monthly active customers, open rates, click-through.</li>
+          <li>Scheduled campaigns and supported events that grew monthly active users 4% to 25k.</li>
+        </ul></details>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.helb{background:#FACC15;color:#111827;justify-content:space-between;min-height:250px}
+.helb .top{display:flex;justify-content:space-between;align-items:start;gap:16px}
+.helb h3{font-size:58px;font-weight:800;line-height:.9;letter-spacing:-.04em}
+.chip{font-size:15px;font-weight:600;background:#0077B5;color:#fff;padding:6px 12px;border-radius:999px;white-space:nowrap}
+.stats{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px}
+.stats p{margin:0;font-size:19px;line-height:1.35;max-width:24ch}
+.fig{display:flex;gap:28px}
+.fig div{display:flex;flex-direction:column}
+.fig b{font-size:38px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.fig span{font-size:14px;margin-top:4px}
+.proj h3{font-size:36px;font-weight:800}
+.proj p{margin:0;font-size:17px;line-height:1.4}
+.proj small{font-size:14px;color:#3F424A}
+.pmap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:24px;align-items:center}
+.carmap{height:170px;border-radius:18px;background:#F4F5F7;position:relative;overflow:hidden;background-image:linear-gradient(#E1E3E8 1px,transparent 1px),linear-gradient(90deg,#E1E3E8 1px,transparent 1px);background-size:28px 28px}
+.carmap span{position:absolute;width:18px;height:18px;border-radius:50%;border:3px solid #fff}
+.phone{width:120px;height:200px;border-radius:26px;background:var(--ink);padding:8px;flex:none;align-self:center}
+.screen{height:100%;border-radius:19px;background:#fff;padding:14px 10px;display:flex;flex-direction:column;gap:7px}
+.screen b{font-size:13px}.screen i{display:block;height:20px;border-radius:7px;background:#E1E3E8}.screen i.on{background:var(--ink)}
+.ml{background:var(--ink);color:#F4F4F1}
+.mlg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr));gap:12px}
+.mlg a{text-decoration:none;background:#23252B;border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.mlg strong{font-size:19px}.mlg span{font-size:15px;color:#B9BCC4;line-height:1.4}
+@media (max-width:600px){.helb h3{font-size:48px}.phone{display:none}}
+</style>
+<div class="sec" id="projects"><h2>Projects</h2><p>Things I've built outside of work, plus a few from work.</p></div>
+<section class="grid" aria-label="Projects">
+  <a class="t s2 helb" href="https://helbapp.com">
+    <div class="top"><h3>HELB</h3><span class="chip">helbapp.com</span></div>
+    <div class="stats">
+      <p>Travellers bring home what shoppers in Singapore ask for.</p>
+      <div class="fig"><div><b>~2,000</b><span>registered users</span></div><div><b>BLOCK71</b><span>backed by</span></div></div>
+    </div>
+  </a>
+  <a class="t s2 proj" href="https://apps.apple.com/us/app/worked/id6747326259" style="background:var(--lilac);flex-direction:row;justify-content:space-between;align-items:stretch">
+    <div style="display:flex;flex-direction:column;justify-content:space-between;gap:16px">
+      <h3>Worked</h3>
+      <p>A workout planner for iOS with calendar planning, CloudKit sync and Strava sign-in.</p>
+      <small>Swift · SwiftUI · SwiftData · On the App Store</small>
+    </div>
+    <div class="phone" aria-hidden="true"><div class="screen"><b>This week</b><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div></div>
+  </a>
+  <a class="t s2 proj" href="https://github.com/gabrieltang515/ParkPulse">
+    <div class="pmap">
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <h3>ParkPulse</h3>
+        <p>Live HDB carpark lots on a map, refreshed from LTA every minute.</p>
+        <small>Expo · Node.js · PostGIS</small>
+      </div>
+      <div class="carmap" aria-hidden="true">
+        <span style="left:18%;top:30%;background:#15161A"></span><span style="left:46%;top:18%;background:#8A8E97"></span><span style="left:62%;top:56%;background:#15161A"></span><span style="left:30%;top:66%;background:#555963"></span><span style="left:80%;top:30%;background:#15161A"></span>
+      </div>
+    </div>
+  </a>
+  <a class="t proj" href="https://github.com/gabrieltang515/hazey" style="background:var(--butter);justify-content:space-between">
+    <h3 style="font-size:32px">Hazey</h3>
+    <p>Singapore's PSI on one page. Telegram pings you past 200.</p>
+    <small>Cloudflare Workers · D1</small>
+  </a>
+  <a class="t proj" href="https://github.com/gabrieltang515/kalshidashboard" style="background:var(--mint);justify-content:space-between">
+    <h3 style="font-size:32px">Kalshi board</h3>
+    <p>Prediction markets with Telegram updates. Built at NUSSIF.</p>
+    <small>Python · Streamlit</small>
+  </a>
+  <div class="t s2 ml">
+    <h3 style="font-size:32px;font-weight:800">Models &amp; ML</h3>
+    <div class="mlg">
+      <a href="https://github.com/Recipier1/Recipier"><strong>Recipier</strong><span>Recipes from plain English. RAG with ChromaDB and BM25.</span></a>
+      <a href="https://github.com/gabrieltang515/tiktoktechjam"><strong>Review filter</strong><span>Spam and off-topic review detection, built at TikTok TechJam.</span></a>
+      <a href="https://github.com/gabrieltang515"><strong>More on GitHub</strong><span>LeetCode in Python, hackathon builds and coursework.</span></a>
+    </div>
+  </div>
+  <div class="t s2">
+    <h3 style="font-size:32px;font-weight:800">Tools I reach for</h3>
+    <div class="tools" style="display:flex;flex-wrap:wrap;gap:8px">
+      <span class="tl">TypeScript</span><span class="tl">Python</span><span class="tl">Swift</span><span class="tl">SQL</span><span class="tl">Java</span><span class="tl">PHP</span><span class="tl">Next.js</span><span class="tl">tRPC</span><span class="tl">Prisma</span><span class="tl">PostgreSQL</span><span class="tl">Supabase</span><span class="tl">Expo</span><span class="tl">SwiftUI</span><span class="tl">LangChain</span><span class="tl">LightGBM</span><span class="tl">XGBoost</span><span class="tl">ChromaDB</span><span class="tl">AWS</span><span class="tl">Cloudflare Workers</span><span class="tl">Laravel</span><span class="tl">Vue.js</span><span class="tl">Figma</span><span class="tl">Jira</span>
+    </div>
+  </div>
+</section>
+
+<style>
+.tl{background:var(--bg);border-radius:999px;padding:8px 14px;font-size:15px;font-weight:600}
+.list{display:flex;flex-direction:column}
+.li{display:flex;justify-content:space-between;align-items:baseline;gap:4px 16px;flex-wrap:wrap;padding:14px 0;border-top:1px solid #E1E3E8}
+.li:first-child{border-top:2px solid var(--ink)}
+.li b{font-size:18px;font-weight:600;line-height:1.3}
+.li span{font-size:15px;color:var(--mute)}
+.li a{text-decoration:none}.li a:hover b{color:var(--cobalt)}
+.li.sch{display:grid;grid-template-columns:40px minmax(0,1fr) auto;align-items:center;gap:12px}
+.li.sch i{width:40px;height:40px;border-radius:10px;background:var(--bg);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:12px;overflow:hidden}
+.li.sch i img{width:100%;height:100%;object-fit:contain;padding:5px}
+@media (max-width:600px){.li.sch{grid-template-columns:40px minmax(0,1fr)}.li.sch span{grid-column:2}}
+.hi{background:var(--tomato);justify-content:space-between;gap:24px}
+.hi h2{font-size:clamp(40px,5vw,60px);font-weight:800;letter-spacing:-.04em;line-height:.95}
+.hi p{margin:0;font-size:18px;max-width:40ch}
+</style>
+<div style="height:16px"></div>
+<section class="grid" aria-label="Education and writing">
+  <div class="t s2">
+    <h3 style="font-size:30px;font-weight:800">Education</h3>
+    <div class="list">
+      <div class="li sch"><i aria-hidden="true">NUS</i><b>B.Comp, Computer Science &amp; Business Administration</b><span>NUS, 2024 to 2028</span></div>
+      <div class="li sch"><i aria-hidden="true">RC4</i><b>Residential College 4</b><span>2024 to 2026</span></div>
+      <div class="li sch"><i aria-hidden="true">NOC</i><b>NUS Overseas Colleges, Southeast Asia</b><span>Ho Chi Minh City, 2025</span></div>
+      <div class="li sch"><i aria-hidden="true">RI</i><b>Raffles Institution</b><span>2016 to 2021</span></div>
+    </div>
+  </div>
+  <div class="t s2">
+    <h3 style="font-size:30px;font-weight:800">Writing &amp; volunteering</h3>
+    <div class="list">
+      <div class="li"><a href="https://www.linkedin.com/in/gabriel-tang-203389268/recent-activity/all/"><b>White paper: Amazon deforestation, carbon sinks and biodiversity</b></a><span>2025</span></div>
+      <div class="li"><a href="https://www.linkedin.com/in/gabriel-tang-203389268/recent-activity/all/"><b>Beyond proximity: intergenerational bonds in an ageing Singapore</b></a><span>2026</span></div>
+      <div class="li"><b>Chairperson, Values in Action with Central Singapore CDC</b><span>2020 to 2021</span></div>
+      <div class="li"><b>Student volunteer, Heartware Network</b><span>2021</span></div>
+    </div>
+  </div>
+  <section id="hi" class="t s4 hi">
+    <h2>Let's build something.</h2>
+    <p>Internships, product ideas, or a good carpark tip.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+      <a class="pill ink" id="mailbtn" href="#" hidden>Email me</a>
+      <a class="pill" href="https://www.linkedin.com/in/gabriel-tang-203389268/">LinkedIn</a>
+      <a class="pill" href="https://github.com/gabrieltang515">GitHub</a>
+      <span id="mailtext" style="font-size:15px" hidden></span>
+    </div>
+  </section>
+</section>
+
+</div>
+<script>
+{
+  // Your email address: it shows the Email button and the address in the contact tile.
+  const EMAIL = 'gabrieltang515@gmail.com';
+  if (EMAIL) {
+    const b = document.getElementById('mailbtn'), t = document.getElementById('mailtext');
+    b.href = 'mailto:' + EMAIL; b.hidden = false;
+    t.textContent = EMAIL; t.hidden = false;
+  }
+}
+</script>
+</body>
+</html>
